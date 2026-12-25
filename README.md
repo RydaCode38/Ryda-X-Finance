@@ -50,6 +50,8 @@ The screenshots depict version 1.0.0 on December 26, 2026. Data is time-sensitiv
 5. Start the EXE, choose English or German, then start **Company radar** and/or **US awards**. Internet access is needed for fresh records. No wallet or trading account is required.
 6. Select a row to inspect the supporting public record. Ctrl+1 / Ctrl+2 switch desks; Ctrl+K focuses search; Ctrl+Plus / Minus zoom and Ctrl+0 resets.
 
+GitHub normalizes the standalone filename to Ryda.X.Finance.exe; its bytes match the original EXE in the ZIP. To verify it in PowerShell, run Get-FileHash -Algorithm SHA256 -LiteralPath '.\Ryda.X.Finance.exe' and compare the hash. The current build is a public preview, not independently tested on a clean Windows machine.
+
 [Detailed bilingual start guide](docs/Start-DE-EN.txt) · [Research and data notes](docs/research.md)
 
 ## Data and research principles

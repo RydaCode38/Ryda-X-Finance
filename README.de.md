@@ -50,6 +50,8 @@ Die Aufnahmen zeigen Version 1.0.0 vom 26. Dezember 2026. Datenstände ändern s
 5. Starte die EXE, wähle Deutsch oder Englisch und aktiviere **Firmenradar** und/oder **US-Vergaben**. Für aktuelle Daten wird eine Internetverbindung benötigt. Keine Wallet oder Handelskonto erforderlich.
 6. Klicke einen Eintrag an, um den öffentlichen Beleg zu prüfen. Strg+1 / Strg+2 wechseln den Bereich; Strg+K öffnet die Suche; Strg+Plus / Minus ändern die Größe, Strg+0 setzt sie zurück.
 
+GitHub benennt den direkten Download in Ryda.X.Finance.exe um; die Datei entspricht bytegenau der EXE im ZIP. In PowerShell prüfst du sie mit Get-FileHash -Algorithm SHA256 -LiteralPath '.\Ryda.X.Finance.exe'. Diese öffentliche Vorschau wurde noch nicht unabhängig auf einem frischen Windows-System geprüft.
+
 [Ausführliche zweisprachige Startanleitung](docs/Start-DE-EN.txt) · [Recherche- und Datenhinweise](docs/research.de.md)
 
 ## Daten und Rechercheprinzipien

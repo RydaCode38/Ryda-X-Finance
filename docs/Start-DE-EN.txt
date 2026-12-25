@@ -1,0 +1,147 @@
+﻿Ryda X Finance 1.0.0
+RydaBlack  •  Windows x64
+
+DEUTSCH
+
+Lege die EXE in einen eigenen, beschreibbaren Ordner. Wenn die Daten auf D
+liegen sollen, eignet sich zum Beispiel D:\Ryda X Finance. Bei einem ZIP
+zuerst entpacken. Halte mindestens 600 MB sowie Platz für das wachsende
+lokale Archiv frei. Die App benötigt Windows 10 oder 11 (x64), .NET Framework
+4.8 und eine Internetverbindung für neue Daten.
+
+Die App legt Finance-Daten neben der EXE an. Darin liegen die Laufzeit,
+deine Einstellungen, die Merkliste und deine eigene Historie. Bewahre
+diesen Ordner bei Updates auf. Wenn du das Programm weitergibst, verwende
+die ursprüngliche EXE oder das Verteilungspaket ohne Finance-Daten.
+
+Diese Ausgabe ist nicht digital signiert. SHA256SUMS.txt enthält die Prüfsumme.
+
+Erste Schritte
+
+1. Starte im Firmenradar und unter US-Vergaben jeweils den gewünschten
+   Scanner. Beide laufen auch beim Wechsel der Ansicht weiter.
+   Nach dem Schließen ist für beide ein neuer Start nötig.
+2. Rechts oben kannst du Deutsch oder Englisch wählen. Strg + 1 und
+   Strg + 2 wechseln den Bereich. Strg + K springt zur Suche.
+   Strg und Plus oder Minus ändern die Größe, Strg + 0 setzt sie zurück.
+3. Ein Klick auf eine Zeile öffnet die Details. Bei Links mit Pfeil
+   öffnet sich die öffentliche Originalquelle im Standardbrowser.
+
+Firmenradar
+
+Der Kalender trennt Börsengänge von Token-Starts. Bei einem angekündigten
+Termin zeigt er die verfügbare Genauigkeit. Nachgemeldete Termine erscheinen
+beim nächsten erfolgreichen Abgleich. Ein Datum ohne Uhrzeit begründet
+keinen sekundengenauen Countdown. Die Adresse eines Firmen-Tokens kannst
+du kopieren, wenn sie im Beleg enthalten ist. Prüfe das Netzwerk.
+Drittanbieter-Wertpapiere werden getrennt von Firmen-Token angezeigt.
+
+US-Vergaben
+
+Unter Ausblick findest du Branchen, Beschaffungspläne, Vertragsenden,
+öffentliche Firmenkontakte und einen historischen Modellvergleich.
+Dokumentierte Kontakte belegen keinen Auftrag. Die fünf Prognosen beziehen
+sich auf Branchen im jeweiligen Zielmonat. Der Branchenvergleich enthält
+einen separaten Vorwärtstest und archiviert auch verfehlte Prognosen.
+
+Unter Aktienbilanz verknüpfen frühere bestätigte US-Erstaufträge ab
+10 Mio. USD die Branche mit konkret beobachteten Aktien. Ein Kurs bei
+der Prognose wird nur mit Zeitbeleg angezeigt. Der vorherige bestätigte
+Schlusskurs dient als Referenz. Eine Aktie kann mehreren Branchen
+zugeordnet sein und zählt in der simulierten Bilanz einmal pro Monat.
+
+Die Simulation nutzt den ersten regulären US-Schlusskurs mit mehr als
+fünf Minuten Vorlauf nach der Zuordnung. Voreingestellt sind 1.000 USD
+je Aktie und 0,10 % Kosten pro Seite. Die Beträge sind änderbar.
+1, 5, 30 und 90 Börsentage bilden alternative Verkaufszeitpunkte.
+Der Vergleich berücksichtigt keine Steuern, Ausschüttungen, Wechselkurse
+oder individuell erreichbaren Ausführungspreise.
+
+Nach Vergabe vergleicht den letzten Schluss vor dem Vergabetag mit
+dem ausgewählten Börsentag danach. Das ist eine historische Messung.
+Die tatsächliche Veröffentlichung kann erheblich später erfolgt sein.
+Das Archiv ergänzt bis zu 90 ältere Kalendertage für den Kursvergleich.
+Der Marktvergleich nutzt SPY. Die vereinfachte Näherung für den
+Unternehmenswert berücksichtigt Börsenwert, Finanzschulden und liquide
+Mittel, sofern gemeldet. Die jeweiligen Bezugsdaten stehen im Detail.
+
+Die Zeit oben bezieht sich auf New York. Zeitstempel im Journal werden
+in Ortszeit angegeben. Kurse können verzögert sein. Die App prüft
+reguläre US-Handelstage. Bei fehlenden Kursen, uneindeutiger Zuordnung
+oder Aktiensplits kann eine Messung offenbleiben. Aktualisierungsintervalle
+und Datenhinweise stehen unter Hilfe. Die Seite mit dem RSS-Bericht kann
+Einzelheiten enthalten, die beim automatischen Abruf nicht verfügbar sind.
+
+Die Anwendung führt keine Orders aus. Weder ein echter Emittent noch
+eine Vergabe garantiert steigende Kurse. Öffentliche Daten können sich
+ändern oder fehlen. Bitte prüfe die Belege eigenständig.
+
+ENGLISH
+
+Extract the ZIP first. Place the executable in a writable folder on your
+preferred drive. Allow 600 MB and room for your growing journal. Requires
+Windows 10 or 11 (x64) and .NET Framework 4.8. New data needs internet access.
+
+Finance-Daten is created next to the executable. It contains runtime files,
+local settings, saved items and your journal. Keep it when updating.
+Share the original executable or distribution ZIP without Finance-Daten.
+
+This build is unsigned. SHA256SUMS.txt contains the SHA-256 checksum.
+
+Getting started
+
+1. Start each scanner separately. Both can run when you switch tabs.
+   Restart the scanners manually after closing the application.
+2. Choose English or German at the top right. Ctrl + 1 and Ctrl + 2
+   switch desks. Ctrl + K focuses search. Use Ctrl and plus or minus to
+   zoom. Ctrl + 0 resets the zoom.
+3. Select a row to inspect the evidence. Links with an arrow open
+   public records in your default browser.
+
+Company radar
+
+The calendar distinguishes exchange listings from company token launches.
+Later schedule announcements appear on the next successful refresh. A date
+with no time does not imply a precise countdown. Copy a verified token
+address only after checking the chain. Third-party securities are displayed
+separately from issuer tokens.
+
+US awards
+
+Outlook covers industries, procurement plans, expiring contracts, documented
+company contacts and a historical comparison. A meeting does not confirm
+an award. The five forecasts concern spending sectors in a target month.
+A separate forward review retains each observed forecast, including misses.
+
+Stock review links issuers using prior verified initial US obligations of
+at least $10 million in the corresponding sector. A price at the forecast
+requires a timestamped quote. A previous verified close serves only as
+a reference. The same stock in several sectors counts once per target month.
+
+The simulation uses the first regular close with more than five minutes of
+lead time after the match. The default stake is $1,000 per stock and costs
+are 0.10% on each side. Both are adjustable. Each of the 1, 5, 30 and 90
+session horizons represents an alternative exit. Price returns exclude tax,
+distributions, FX and your own execution conditions.
+
+After award compares the last close before an award date with the selected
+trading session after it. This is a retrospective measurement. Publication
+may follow much later. The review adds up to 90 older calendar days of
+observations to the main archive. SPY is the comparison. The simplified
+enterprise value estimate uses market capitalization, borrowings and cash
+when available. See the issuer details for the dates of these inputs.
+
+The header shows New York time. Journal timestamps are local. Quotes may
+be delayed. The app checks regular US trading sessions. Missing quotes,
+uncertain matches and corporate actions may prevent a measurement.
+Open Help for refresh intervals and data notes. An original RSS bulletin
+may contain more detail than the automated feed provides.
+
+The app never places orders. Real issuers and contract awards do not
+guarantee rising prices. Public records can change or be incomplete.
+Check the original evidence.
+
+Runtime notices
+
+Electron and Chromium notices are included in Finance-Daten\App-… under
+LICENSE and LICENSES.chromium.html. See Notices for the bytenode license.
